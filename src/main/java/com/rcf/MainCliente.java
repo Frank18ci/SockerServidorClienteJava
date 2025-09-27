@@ -1,7 +1,6 @@
 package com.rcf;
 
 import com.rcf.cliente.ClienteMensaje;
-import com.rcf.servidor.ServidorMensaje;
 
 import java.io.IOException;
 
